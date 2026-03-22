@@ -1,0 +1,5 @@
+AES_Python
+Flask
+mysql-connector-python
+dotenv
+pycrypto

@@ -11,7 +11,6 @@ PASSWORD = os.getenv("PASSWORD")
 DATABASE = os.getenv("DATABASE")
 
 try:
-    # conexao = mysql.connector.connect(host="localhost",user="root",password="uni,312",database="desafio")
     conexao = mysql.connector.connect(host=HOST,user=USER,password=PASSWORD,database=DATABASE)
     cursor = conexao.cursor()
     print("Conexão realizada com sucesso")
